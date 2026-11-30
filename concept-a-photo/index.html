@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="UTF-8">
+<meta name="ad.size" content="width=300,height=600">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+<meta name="viewport" content="width=300,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Polyrizon Ltd. — Investor Relations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Poppins:wght@400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!--
+  Polyrizon Ltd. — IR display banner, 300x600 — Concept A: Photo / Dark.
+  Promotes: https://media-console-group.github.io/polyrizon-ir-concept/
+  Full-bleed company illustrations per slide (Ken Burns zoom + scrims), a
+  floating stat chip, persistent logo/ticker chrome, stat row + CTA +
+  forward-looking-statements line. Concept C is generated from this file
+  (scripts/build_concept_c.py), so re-run that after every edit here.
+  Every slide's copy and stat must come from the live IR site.
+-->
+
+<div id="banner" aria-label="Polyrizon Ltd. investor relations advertisement">
+
+  <div id="slides">
+    <!-- Slide 1 -->
+    <section class="slide" data-index="0">
+      <img class="slide-bg" src="assets/slide-1.jpg" alt="Company illustration: airborne particles drawn in through the nose">
+      <div class="slide-scrim-top"></div>
+      <div class="slide-scrim-bottom"></div>
+      <div class="slide-copy">
+        <div class="mid-chip">
+          <span class="chip-num">20<em>M</em></span>
+          <span class="chip-label">Americans diagnosed with<br>allergies (CDC, per company)</span>
+        </div>
+        <div class="copy-bottom">
+          <div class="kicker">Clinical-stage &middot; Intranasal hydrogels</div>
+          <h1>Expanding<br>horizons of<br><em>intranasal care.</em></h1>
+          <p>Nasal-spray hydrogels on two platforms: a barrier against allergens, and drug delivery.</p>
+        </div>
+      </div>
+    </section>
+    <!-- Slide 2 -->
+    <section class="slide" data-index="1">
+      <img class="slide-bg" src="assets/slide-2.jpg" alt="Company illustration: a nasal spray in use">
+      <div class="slide-scrim-top"></div>
+      <div class="slide-scrim-bottom"></div>
+      <div class="slide-copy">
+        <div class="mid-chip">
+          <span class="chip-num">120<em>/120</em></span>
+          <span class="chip-label">Patients randomized<br>at 5 U.S. clinical sites</span>
+        </div>
+        <div class="copy-bottom">
+          <div class="kicker">NASARIX&trade; Allergy Blocker</div>
+          <h1>Its U.S. study<br>is now<br><em>fully enrolled.</em></h1>
+          <p>Randomized, controlled study vs. saline spray in adults with allergic rhinitis.</p>
+        </div>
+      </div>
+    </section>
+    <!-- Slide 3 -->
+    <section class="slide" data-index="2">
+      <img class="slide-bg" src="assets/slide-3.jpg" alt="Company illustration: a hydrogel layer over the cilia of the nasal lining">
+      <div class="slide-scrim-top"></div>
+      <div class="slide-scrim-bottom"></div>
+      <div class="slide-copy">
+        <div class="mid-chip">
+          <span class="chip-num">5<em>/5</em></span>
+          <span class="chip-label">Lab time points with less<br>allergen transfer vs. HPMC</span>
+        </div>
+        <div class="copy-bottom">
+          <div class="kicker">Capture and Contain&trade;</div>
+          <h1>A hydrogel<br>shield, sprayed<br><em>where we breathe.</em></h1>
+          <p>In vitro, PL-14 (now NASARIX&trade;) cut dust-mite allergen transfer at 1&ndash;24 hours.</p>
+        </div>
+      </div>
+    </section>
+    <!-- Slide 4 -->
+    <section class="slide" data-index="3">
+      <img class="slide-bg" src="assets/slide-4.jpg" alt="Company illustration: nasal delivery toward the brain">
+      <div class="slide-scrim-top"></div>
+      <div class="slide-scrim-bottom"></div>
+      <div class="slide-copy">
+        <div class="mid-chip">
+          <span class="chip-num">94.6<em>%</em></span>
+          <span class="chip-label">In vestibule &amp; upper turbinate<br>vs. 79.6% reference (lab cast)</span>
+        </div>
+        <div class="copy-bottom">
+          <div class="kicker">Trap and Target&trade;</div>
+          <h1>Delivery<br>tailored to<br><em>each molecule.</em></h1>
+          <p>Naloxone formulation data, a Clearmind MEAI agreement, and EP and U.S. patent applications.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Persistent chrome — sits above the rotating slides -->
+  <header id="top-bar" class="reveal" data-delay="0">
+    <div id="logo"><img class="lockup" src="assets/logo-white.png" alt="Polyrizon" width="100" height="28"></div>
+    <div id="eyebrow">NASDAQ:&nbsp;PLRZ&nbsp;&middot;&nbsp;INVESTOR&nbsp;RELATIONS</div>
+  </header>
+
+  <button type="button" class="nav-arrow" id="arrow-prev" aria-label="Previous slide">
+    <svg viewBox="0 0 16 16"><path d="M10 3 6 8l4 5" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <button type="button" class="nav-arrow" id="arrow-next" aria-label="Next slide">
+    <svg viewBox="0 0 16 16"><path d="M6 3l4 5-4 5" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <div id="bottom-fixed" class="reveal" data-delay="4">
+    <div id="dots" role="tablist" aria-label="Slide selector">
+      <button class="dot active" data-index="0" aria-label="Slide 1: Overview"></button>
+      <button class="dot" data-index="1" aria-label="Slide 2: NASARIX study"></button>
+      <button class="dot" data-index="2" aria-label="Slide 3: Capture and Contain"></button>
+      <button class="dot" data-index="3" aria-label="Slide 4: Trap and Target"></button>
+    </div>
+
+    <div id="stat-row">
+      <div class="stat">
+        <span class="stat-num">2</span>
+        <span class="stat-label">Hydrogel platforms</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat">
+        <span class="stat-num">5</span>
+        <span class="stat-label">U.S. clinical sites</span>
+      </div>
+    </div>
+
+    <a href="#" id="cta">
+      <span>Explore Polyrizon IR</span>
+      <svg viewBox="0 0 16 16" id="cta-arrow" aria-hidden="true"><path d="M4 8h8M8 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+    <p id="disclosure">NASARIX&trade; is investigational and not available for sale. Lab results may not predict clinical results. Forward-looking statements, including on study timing, partnerships, patents and the proposed Arrow Aviation transaction. See SEC filings for risk factors.</p>
+  </div>
+
+  <!-- Standard HTML5-ad click-tag plumbing -->
+  <div id="click-tag-wrapper"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
